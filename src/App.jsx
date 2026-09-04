@@ -14,6 +14,12 @@ import eldenring from './assets/eldenring.png'
 import liesofp from './assets/liesofp.png'
 import redead from './assets/redead.png'
 import lordsofthefallen from './assets/lordsofthefallen.png'
+import wildhearts from './assets/wildhearts.png'
+import expedition33 from './assets/expedition33.png'
+import finalfantasy from './assets/finalfantasy.png'
+import needforspeed from './assets/needforspeed.png'
+import remnant2 from './assets/remnant2.png'
+import diabloimmortal from './assets/diabloimmortal.png'
 import './App.css'
 
 function App() {
@@ -31,6 +37,7 @@ function App() {
             <p>
               The Lord of the Rings is a 2001-2003 epic fantasy film trilogy directed by Peter Jackson and based on the novels by J.R.R. Tolkien. Frodo Baggins, a young hobbit, inherits a ring of terrible power and sets out with a fellowship of eight companions to destroy it in the fires of Mount Doom, the only place it can be unmade, before the dark lord Sauron reclaims it and enslaves Middle-earth.
             </p>
+            <button type="button" className="movieBtn" link="https://www.youtube.com/watch?v=V75dMMIW2v4">Trailer</button>
           </div>
         </div>
 
@@ -198,7 +205,7 @@ function App() {
           <div>
             <h3>Elden Ring</h3>
             <p>
-              Elden Ring is a 2022 action role-playing game developed by FromSoftware and published by Bandai Namco Entertainment. The game is set in the world of Elden Ring, where players take on the role of a Tarnished, a character who has been cast out of the Lands Between and must find their way back to the throne.
+              Elden Ring is a 2022 open-world action role-playing game developed by FromSoftware and published by Bandai Namco Entertainment, directed by Hidetaka Miyazaki with worldbuilding by George R. R. Martin. You play a Tarnished, an exile called back to the Lands Between after the Elden Ring is shattered, hunting the demigod children of Queen Marika who hold its scattered shards and the claim to become Elden Lord.
             </p>
           </div>
         </div>
@@ -207,22 +214,22 @@ function App() {
           <div>
             <h3>Lies of P</h3>
             <p>
-              Elden Ring is a 2022 action role-playing game developed by FromSoftware and published by Bandai Namco Entertainment. The game is set in the world of Elden Ring, where players take on the role of a Tarnished, a character who has been cast out of the Lands Between and must find their way back to the throne.
+              Lies of P is a 2023 souls-like action role-playing game developed by Round8 Studio and published by Neowiz. It retells Pinocchio in Krat, a Belle Epoque city where the mechanical puppets built to serve the citizens have turned on them. You play P, a puppet searching the ruined streets for his creator Geppetto, and the lies you choose to tell make him a little more human and steer which ending you reach.
             </p>
           </div>
           <div>
-            <img src={liesofp} alt="Elden Ring poster" />
+            <img src={liesofp} alt="Lies of P cover art" />
           </div>
         </div>
 
         <div className="game">
           <div>
-            <img src={redead} alt="Elden Ring poster" />
+            <img src={redead} alt="Red Dead Redemption 2 cover art" />
           </div>
           <div>
-            <h3>Read Dead Redemption 2</h3>
+            <h3>Red Dead Redemption 2</h3>
             <p>
-              Elden Ring is a 2022 action role-playing game developed by FromSoftware and published by Bandai Namco Entertainment. The game is set in the world of Elden Ring, where players take on the role of a Tarnished, a character who has been cast out of the Lands Between and must find their way back to the throne.
+              Red Dead Redemption 2 is a 2018 open-world western developed and published by Rockstar Games. Set in 1899, as the frontier closes and lawmen hunt down the last outlaw gangs, it follows Arthur Morgan, senior enforcer of the Van der Linde gang, whose loyalty to the man who raised him is tested after a botched robbery in Blackwater sends them running and slowly tears the gang apart.
             </p>
           </div>
         </div>
@@ -231,11 +238,83 @@ function App() {
           <div>
             <h3>Lords of the Fallen</h3>
             <p>
-              Elden Ring is a 2022 action role-playing game developed by FromSoftware and published by Bandai Namco Entertainment. The game is set in the world of Elden Ring, where players take on the role of a Tarnished, a character who has been cast out of the Lands Between and must find their way back to the throne.
+              Lords of the Fallen is a 2023 action role-playing game developed by Hexworks and published by CI Games, a reboot of the 2014 original. As a Dark Crusader raised from the dead to stop the demon god Adyr from returning, you carry a lantern that reveals Umbral, the decaying realm of the dead laid over the world of the living, and lets you cross between the two at will.
             </p>
           </div>
           <div>
-            <img src={lordsofthefallen} alt="Elden Ring poster" />
+            <img src={lordsofthefallen} alt="Lords of the Fallen cover art" />
+          </div>
+        </div>
+
+        <div className="game">
+          <div>
+            <img src={wildhearts} alt="Wild Hearts cover art" />
+          </div>
+          <div>
+            <h3>Wild Hearts</h3>
+            <p>
+              Wild Hearts is a 2023 hunting action game developed by Omega Force and published by Electronic Arts. In Azuma, a land inspired by feudal Japan, nature has produced Kemono, enormous beasts fused with the elements. You hunt them using Karakuri, an ancient buildable technology that lets you throw up walls, springs and gliders in the middle of a fight to turn a losing hunt around.
+            </p>
+          </div>
+        </div>
+
+        <div className="game">
+          <div>
+            <h3>Clair Obscur: Expedition 33</h3>
+            <p>
+              Clair Obscur: Expedition 33 is a 2025 turn-based role-playing game developed by Sandfall Interactive and published by Kepler Interactive, layering real-time dodges, parries and counters onto its turn-based combat. Once a year the Paintress wakes and paints a number on her monolith, and everyone of that age crumbles to smoke. Expedition 33 is the latest group to set out to kill her, before the next number is theirs.
+            </p>
+          </div>
+          <div>
+            <img src={expedition33} alt="Clair Obscur: Expedition 33 cover art" />
+          </div>
+        </div>
+
+        <div className="game">
+          <div>
+            <img src={finalfantasy} alt="Final Fantasy VII cover art" />
+          </div>
+          <div>
+            <h3>Final Fantasy VII</h3>
+            <p>
+              Final Fantasy VII is a 1997 role-playing game developed and published by Square. Cloud Strife, a mercenary and former member of Shinra's elite SOLDIER unit, hires on with the eco-terrorist group AVALANCHE to stop the Shinra Electric Power Company draining the planet's lifeblood as Mako energy, and the job turns into a pursuit of Sephiroth, the man Cloud remembers burning down his hometown.
+            </p>
+          </div>
+        </div>
+
+        <div className="game">
+          <div>
+            <h3>Need for Speed</h3>
+            <p>
+              Need for Speed is a racing series published by Electronic Arts and running since 1994, passed between studios including EA Black Box, Criterion Games and Ghost Games. It is best known for its street racing era, pairing heavily customised cars with police pursuits and trading the clean lines of circuit racing for night runs through open city streets, where the real win is escaping with your money intact.
+            </p>
+          </div>
+          <div>
+            <img src={needforspeed} alt="Need for Speed cover art" />
+          </div>
+        </div>
+
+        <div className="game">
+          <div>
+            <img src={remnant2} alt="Remnant 2 cover art" />
+          </div>
+          <div>
+            <h3>Remnant 2</h3>
+            <p>
+              Remnant 2 is a 2023 third-person souls-like shooter developed by Gunfire Games and published by Gearbox Publishing. Humanity is still losing ground to the Root, an invading growth that spreads from world to world, and you travel by stone portal to fight it across procedurally assembled realms, so each playthrough deals out different areas, bosses and quests for you and up to two other players.
+            </p>
+          </div>
+        </div>
+
+        <div className="game">
+          <div>
+            <h3>Diablo Immortal</h3>
+            <p>
+              Diablo Immortal is a 2022 free-to-play action role-playing game developed by Blizzard Entertainment and NetEase for mobile and PC. Set in the twenty years between Diablo II and Diablo III, it sends one of six classes across Sanctuary to hunt the scattered shards of the corrupted Worldstone before Skarn, Diablo's lieutenant, can gather them and bring his master back.
+            </p>
+          </div>
+          <div>
+            <img src={diabloimmortal} alt="Diablo Immortal cover art" />
           </div>
         </div>
       </section>
