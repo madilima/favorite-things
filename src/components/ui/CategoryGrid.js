@@ -8,18 +8,18 @@ export const CategoryStage = styled.div`
 
 export const CategoryGrid = styled.ul`
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 20px;
   margin: 40px 0 0;
   padding: 8px 24px 48px;
   list-style: none;
   text-align: left;
 
-  /* staircase on wide screens: each tile one column right and one row down */
+  /* staircase on wide screens: each tile spans two columns and steps one column right and one row down */
   @media (min-width: 900px) {
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(6, 1fr);
 
-    ${[1, 2, 3, 4, 5].map((n) => `& > li:nth-child(${n}) { grid-column: ${n}; grid-row: ${n}; }`).join('\n')}
+    ${[1, 2, 3, 4, 5].map((n) => `& > li:nth-child(${n}) { grid-column: ${n} / span 2; grid-row: ${n}; }`).join('\n')}
   }
 `
 
